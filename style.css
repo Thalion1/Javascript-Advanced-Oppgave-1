@@ -1,0 +1,22 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 100vw;
+    height: 100vh;
+    position: absolute;
+    top: 0vh;/* top: 94.8vh; */
+    left: 0vw;/* left: 97.5vw; */
+}
+
+.test {
+    --test: blue;
+    position: fixed;
+    background-color: var(--test);
+    width: 3em;
+    height: 3em;
+    /* left: 95.5%; */
+    /* top: 95%; */
+}
